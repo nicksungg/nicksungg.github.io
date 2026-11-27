@@ -14,6 +14,8 @@ Plain static HTML, CSS and JavaScript, served by GitHub Pages from the `main` br
 | `assets/css/style.css` | All styles, light and dark |
 | `assets/js/main.js` | Theme toggle, menu, tabs |
 | `assets/js/live.js` | Finds the live demos and shows whether each one is up |
+| `papers/*.pdf` | Manuscripts under review, reachable by direct link only (no page links to them) |
+| `sitemap.xml`, `robots.txt`, `google*.html` | For Google Search Console; keep the `google*.html` file |
 
 ## Live demos
 
