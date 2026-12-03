@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T11:18:22Z",
+  "updated": "2026-12-03T13:56:02Z",
   "demos": {
     "blendednet": {
       "url": "https://organization-exempt-prevention-plaza.trycloudflare.com",
@@ -7,7 +7,7 @@
     },
     "blendednetpp": {
       "url": "https://expense-cedar-salaries-cons.trycloudflare.com",
-      "ok": true
+      "ok": false
     },
     "structures": {
       "url": "https://span-simon-vip-seal.trycloudflare.com",
