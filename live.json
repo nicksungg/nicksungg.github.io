@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-03T11:09:52Z",
+  "updated": "2026-12-03T11:14:07Z",
   "demos": {
     "blendednet": {
       "url": "https://organization-exempt-prevention-plaza.trycloudflare.com",
       "ok": true
     },
     "blendednetpp": {
-      "url": "https://asks-parties-leon-developing.trycloudflare.com",
+      "url": null,
       "ok": false
     },
     "structures": {
