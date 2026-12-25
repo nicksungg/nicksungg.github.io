@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=1">
+  <link rel="stylesheet" href="assets/css/style.css?v=2">
   <script>
     document.documentElement.classList.add('js');
     (function () {
@@ -165,32 +165,52 @@
         <div class="demo-info">
           <div class="card">
             <span class="eyebrow">BlendedNet++ Structures · AIAA SciTech 2027</span>
-            <h3 style="margin-top:6px">Build the airframe and its internal structure</h3>
-            <p>Sliders set the planform and the layout of ribs, spars and frames. nTop builds the outer surface and the internal structure on my workstation, and you can turn both in 3D. The Pareto explorer runs the inverse design: it searches for low-mass designs for a mission and builds three of them.</p>
+            <h3 style="margin-top:6px">From a mission to airframe designs</h3>
+            <p>Enter a mission: a flight condition, and the payload volume, fuel volume and lift-to-drag ratio the aircraft must reach. The surrogate model from the paper sweeps about 3 million candidate designs in half a minute and keeps those that pass its stress screen and meet the mission. nTop then builds the three lightest in 3D on my workstation. Masses and stress bounds are predictions of the surrogate model.</p>
+            <p>The <b>3D viewer</b> and the <b>Pareto explorer</b> are the earlier demos: set the planform and the layout of ribs, spars and frames yourself, and nTop builds the outer surface and the internal structure.</p>
             <div class="demo-actions">
-              <span class="status" data-demo-status="structures">Checking…</span>
-              <button class="btn demo" type="button" data-for="structures" data-demo-path="/">3D viewer</button>
-              <button class="btn" type="button" data-for="structures" data-demo-path="/pareto">Pareto explorer</button>
+              <span class="status" data-demo-status-of="structures">Checking…</span>
+              <button class="btn demo" type="button" aria-pressed="true" data-for="structures" data-demo-view="mission" data-demo-name="mission" data-demo-path="/">Mission to designs</button>
+              <button class="btn" type="button" aria-pressed="false" data-for="structures" data-demo-view="viewer" data-demo-name="structures" data-demo-path="/">3D viewer</button>
+              <button class="btn" type="button" aria-pressed="false" data-for="structures" data-demo-view="pareto" data-demo-name="structures" data-demo-path="/pareto">Pareto explorer</button>
+              <button class="btn" type="button" aria-pressed="false" data-for="structures" data-demo-view="video"><svg><use href="#i-play"/></svg>Video</button>
               <a class="btn" data-demo-open="structures" href="#" target="_blank" rel="noopener" hidden><svg><use href="#i-arrow"/></svg>Open in a new tab</a>
             </div>
           </div>
           <div class="card">
             <h3>What to try</h3>
-            <ol>
-              <li>In the <b>3D viewer</b>, click <b>Build geometry</b>. The build takes about 40 seconds.</li>
-              <li>Change the number of ribs or the wing sweep and build again to compare.</li>
-              <li>In the <b>Pareto explorer</b>, click <b>Run inverse design</b>. The search takes about 75 seconds, then three designs are built.</li>
+            <ol data-demo-help="mission video">
+              <li>Pick one of the paper's five missions with <b>Case 1</b> to <b>5</b>, or set your own with the sliders, and click <b>Search designs</b>. The search takes about half a minute.</li>
+              <li>Each dot in the chart is one planform: its lightest design that meets the mission. The three lightest are shown in 3D. The paper's missions are built already; for a new mission nTop needs about two minutes.</li>
+              <li>Drag a 3D view to turn it and open <b>Sizing and layout</b> under it. Click another dot to build that design too.</li>
             </ol>
-            <p class="note">Each build uses a licensed copy of nTop, so this demo is limited to 30 builds an hour.</p>
+            <ol data-demo-help="viewer" hidden>
+              <li>Click <b>Build geometry</b>. The build takes about 40 seconds.</li>
+              <li>Change the number of ribs or the wing sweep and build again to compare.</li>
+            </ol>
+            <ol data-demo-help="pareto" hidden>
+              <li>Click <b>Run inverse design</b>. The search takes about 75 seconds.</li>
+              <li>Three of the designs it finds are then built in 3D.</li>
+            </ol>
+            <p class="note">Each new build uses a licensed copy of nTop, so each of the two demos is limited to 30 builds an hour.</p>
           </div>
         </div>
-        <div class="demo-frame" data-demo-frame="structures" data-path="/">
+        <div class="demo-frame" data-demo-frame="structures" data-demo-name="mission" data-view="mission" data-path="/">
           <iframe title="BlendedNet++ Structures live demo" allow="fullscreen"></iframe>
           <div class="demo-off" hidden>
             <div>
               <img src="assets/img/projects/structures.jpg" alt="" width="1600" height="1000">
               <h3>This demo is offline right now</h3>
               <p>It runs on my workstation, which is down or busy at the moment. The figure above is from the paper. <a href="mailto:nicksung@mit.edu">Email me</a> and I will bring the demo back up.</p>
+            </div>
+          </div>
+          <div class="demo-video" data-demo="mission" hidden>
+            <div>
+              <video controls playsinline preload="none" poster="assets/video/mission-demo.jpg" width="1920" height="1080" aria-label="Video of the mission to designs demo">
+                <source src="assets/video/mission-demo.mp4" type="video/mp4">
+              </video>
+              <p data-offline-note hidden><b>The live demo is offline right now.</b> It runs on my workstation, which is down or busy at the moment. <a href="mailto:nicksung@mit.edu">Email me</a> and I will bring it back up.</p>
+              <p>A 90 second recording of the live demo, without sound. A script moves the pointer. Waiting is shown faster and marked on screen: the two searches 4 times, the nTop builds 16 times.</p>
             </div>
           </div>
         </div>
@@ -205,13 +225,13 @@
 <footer>
   <div class="wrap">
     <span>© <span id="year">2026</span> Nicholas Sung</span>
-    <span>Last updated November 2026</span>
+    <span>Last updated December 2026</span>
   </div>
 </footer>
 
 <button class="icon-btn to-top" id="toTop" aria-label="Back to top"><svg><use href="#i-up"/></svg></button>
 
 <script src="assets/js/main.js?v=1"></script>
-<script src="assets/js/live.js?v=3"></script>
+<script src="assets/js/live.js?v=4"></script>
 </body>
 </html>

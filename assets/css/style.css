@@ -412,6 +412,17 @@ svg { flex: none; }
 .demo-off img { width: min(560px, 100%); border-radius: 12px; border: 1px solid var(--line); margin: 0 auto 18px; }
 .demo-off h3 { font-size: 1.2rem; margin-bottom: 6px; }
 .demo-off p { color: var(--muted); max-width: 52ch; margin: 0 auto; font-size: .93rem; }
+.demo-info .card p + p { margin-top: 8px; }
+.demo-info ol[hidden] { display: none; }
+.demo-actions .btn[aria-pressed="true"] { cursor: default; }
+.demo-video {
+  position: absolute; inset: 0; z-index: 2; display: grid; place-items: start center; text-align: center; padding: 24px 20px;
+  background: var(--surface); overflow: auto;
+}
+.demo-video[hidden] { display: none; }
+.demo-video video { display: block; width: min(1000px, 100%); height: auto; margin: 0 auto 14px; border-radius: 12px; border: 1px solid var(--line); background: #f4f2ed; }
+.demo-video p { color: var(--muted); max-width: 70ch; margin: 6px auto 0; font-size: .93rem; }
+.demo-video p[hidden] { display: none; }
 @media (max-width: 820px) { .demo-info { grid-template-columns: 1fr; } }
 
 /* ---------- Contact ---------- */

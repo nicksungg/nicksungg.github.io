@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=1">
+  <link rel="stylesheet" href="assets/css/style.css?v=2">
   <script>
     document.documentElement.classList.add('js');
     (function () {
@@ -135,13 +135,13 @@
         <a class="thumb" href="demos.html#structures">
           <img src="assets/img/projects/structures.jpg" alt="Internal ribs, spars and frames of a blended wing body aircraft, colored by stress, inside a translucent outer surface" loading="lazy" width="1600" height="1000">
           <span class="when">AIAA SciTech 2027</span>
-          <span class="status" data-demo-status="structures">Checking…</span>
+          <span class="status" data-demo-status="mission">Checking…</span>
         </a>
         <div class="body">
           <h3>BlendedNet++ Structures</h3>
           <div class="org">MIT DeCoDE Lab with nTop and MIT Lincoln Laboratory</div>
           <p>An aerostructural dataset and inverse design benchmark. Aerodynamic surface forces predicted by BlendedNet++ load a parametric shell finite element model: 13,989 analyzed runs on 1,369 planforms, linking shape, flight condition, and structural sizing to airframe mass, internal volume, and stress. Designs chosen with the surrogate are verified again by finite element analysis. With nTop, I organized a design challenge built on this dataset for the <a href="https://www.linkedin.com/posts/we-are-excited-to-share-that-ntop-is-once-share-7490517883760844800-FCoN/" target="_blank" rel="noopener">ASME IDETC-CIE 2026 Student Hackathon</a>.</p>
-          <p><b>In the demo:</b> set the planform and the structural layout, build the outer surface and internal structure with nTop, and explore them in 3D. The Pareto explorer finds low-mass designs for a mission.</p>
+          <p><b>In the demo:</b> enter a mission, and the surrogate sweeps about 3 million candidate designs for the lightest ones that pass the stress screen, which nTop builds in 3D. You can also set the planform and the structural layout yourself and explore the outer surface and internal structure.</p>
           <div class="tags"><span class="tag">Finite Element Analysis</span><span class="tag">Multiphysics</span><span class="tag">nTop</span><span class="tag">Inverse Design</span></div>
           <div class="pub-links">
             <a class="btn demo" href="demos.html#structures"><svg><use href="#i-play"/></svg>Live demo</a>
@@ -255,13 +255,13 @@
 <footer>
   <div class="wrap">
     <span>© <span id="year">2026</span> Nicholas Sung</span>
-    <span>Last updated November 2026</span>
+    <span>Last updated December 2026</span>
   </div>
 </footer>
 
 <button class="icon-btn to-top" id="toTop" aria-label="Back to top"><svg><use href="#i-up"/></svg></button>
 
 <script src="assets/js/main.js?v=1"></script>
-<script src="assets/js/live.js?v=3"></script>
+<script src="assets/js/live.js?v=4"></script>
 </body>
 </html>

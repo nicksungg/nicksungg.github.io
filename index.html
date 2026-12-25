@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=1">
+  <link rel="stylesheet" href="assets/css/style.css?v=2">
   <script>
     document.documentElement.classList.add('js');
     (function () {
@@ -260,17 +260,17 @@
         <aside class="sc-side">
           <div>
             <span class="eyebrow">BlendedNet++ Structures · AIAA SciTech 2027</span>
-            <h3>Build the airframe and its internal structure</h3>
+            <h3>From a mission to airframe designs</h3>
             <p>An aerostructural dataset in which <em>predicted aerodynamic loads drive a shell finite element model</em>, and a benchmark for choosing planform, layout, and sizing to minimize mass under stress and volume limits.</p>
           </div>
           <ol class="sc-steps">
-            <li>Move the sliders for the planform and the structural layout.</li>
-            <li><b>Build geometry</b> runs nTop on my workstation, in about 40 seconds.</li>
-            <li>Explore the outer surface and the internal structure in 3D.</li>
-            <li>The <b>Pareto explorer</b> finds low-mass designs for a mission you set.</li>
+            <li>Enter a mission: a flight condition, payload and fuel volume, and lift-to-drag ratio.</li>
+            <li>The surrogate sweeps about 3 million candidate designs in half a minute.</li>
+            <li><b>nTop</b> builds the three lightest in 3D on my workstation.</li>
+            <li>In the <b>3D viewer</b>, set the planform and the structural layout yourself.</li>
           </ol>
           <div class="sc-stats"><div><b>13,989</b><span>analyzed runs</span></div><div><b>1,369</b><span>planforms</span></div><div><b>1.2%</b><span>median error in predicted mass</span></div></div>
-          <span class="status" data-demo-status="structures">Checking…</span>
+          <span class="status" data-demo-status="mission">Checking…</span>
           <div class="sc-links"><a class="go" href="demos.html#structures">Live demo</a><a href="https://www.linkedin.com/posts/we-are-excited-to-share-that-ntop-is-once-share-7490517883760844800-FCoN/" target="_blank" rel="noopener">IDETC 2026 hackathon</a></div>
         </aside>
       </div>
@@ -335,6 +335,6 @@
 <button class="icon-btn to-top" id="toTop" aria-label="Back to top"><svg><use href="#i-up"/></svg></button>
 
 <script src="assets/js/main.js?v=1"></script>
-<script src="assets/js/live.js?v=3"></script>
+<script src="assets/js/live.js?v=4"></script>
 </body>
 </html>
