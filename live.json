@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T15:58:07Z",
+  "updated": "2026-12-25T16:08:47Z",
   "demos": {
     "blendednet": {
       "url": "https://hollow-hardly-scanning-approved.trycloudflare.com",
@@ -15,7 +15,7 @@
     },
     "mission": {
       "url": "https://baseline-median-participating-richard.trycloudflare.com",
-      "ok": true
+      "ok": false
     }
   }
 }
