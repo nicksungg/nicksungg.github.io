@@ -1,9 +1,9 @@
 {
-  "updated": "2027-01-01T14:03:47Z",
+  "updated": "2027-01-01T14:08:05Z",
   "demos": {
     "blendednet": {
       "url": "https://hollow-hardly-scanning-approved.trycloudflare.com",
-      "ok": true
+      "ok": false
     },
     "blendednetpp": {
       "url": "https://marilyn-zip-removable-excellent.trycloudflare.com",
@@ -11,10 +11,10 @@
     },
     "structures": {
       "url": "https://controller-jpg-lighter-calculate.trycloudflare.com",
-      "ok": true
+      "ok": false
     },
     "mission": {
-      "url": "https://baseline-median-participating-richard.trycloudflare.com",
+      "url": null,
       "ok": false
     }
   }
